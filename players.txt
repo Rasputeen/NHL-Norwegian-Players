@@ -1,0 +1,6 @@
+# One player per line (first + last name, as on NHL.com). Lines starting with # are ignored.
+# Add a player = add a line. Remove a player = delete the line.
+Connor McDavid
+Leon Draisaitl
+Auston Matthews
+Nathan MacKinnon
